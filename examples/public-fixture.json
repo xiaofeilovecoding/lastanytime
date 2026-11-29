@@ -1,0 +1,18 @@
+[
+  {
+    "source": "authorized",
+    "public": true,
+    "basis": "Synthetic offline example",
+    "url": "https://example.org/python-runtime?utm_source=fixture",
+    "title": "Python Runtime Performance Note (synthetic)",
+    "published": "2024-02-29",
+    "excerpt": "Fixture showing an explicit publication date."
+  },
+  {
+    "source": "public-index",
+    "basis": "Synthetic offline index",
+    "url": "https://example.net/python-runtime",
+    "title": "Python Runtime Benchmark (synthetic)",
+    "indexed": "2024-02-29T16:00:00Z"
+  }
+]
