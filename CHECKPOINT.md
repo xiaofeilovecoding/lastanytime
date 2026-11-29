@@ -25,3 +25,10 @@
 - 中文联网 CLI 样例从中国政府网获得 2025-08-26 的范围内发布证据，并向 Crossref 发送两条中文查询。其中一次成功返回并筛至零条，另一次被限流，报告保留两种状态。
 - Brave 依赖凭据，未做认证联网测试。英文和简体中文已实测。其他语种未做召回测试。
 - 下一步是普通 push 到 `origin/main` 并核查 Windows 与 Ubuntu CI 的实际结果。
+
+## 远端验收
+
+- 已普通推送到私有仓库的 `origin/main`，通过 GitHub 分支接口核对功能提交 `5cf4e6803ce8fb5167f334f8cc86dba46725d897`。
+- Windows Node 24 与 Ubuntu Node 22 均通过 12 项测试、CLI 帮助和离线样例。[推送 CI](https://github.com/xiaofeilovecoding/lastanytime/actions/runs/46284151184)
+- 两个平台的英文和中文公开联网样例均通过。[联网 CI](https://github.com/xiaofeilovecoding/lastanytime/actions/runs/46284272364)
+- 剩余的认证验证取决于 Brave 凭据。功能版本的公开验收已完成。本节为验收记录更新。
